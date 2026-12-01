@@ -7,7 +7,7 @@
 #define CSV_FILE "dataset_id_ascending.csv"   /* 읽을 CSV 파일 이름 */
 #define PATH_LEN 1024
 
- /* 파일이 열리는지 조용히 확인 */
+ /* 파일이 열리는지 확인 */
 static int file_exists(const char* path)
 {
     FILE* fp = fopen(path, "r");
